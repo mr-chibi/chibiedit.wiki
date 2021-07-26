@@ -1,11 +1,11 @@
 <h3>Walls:</h3>
+<p>The walls commands has been changed to direction of player facing "pos2"!</p>
 <ul>
   <li>1. Hold a "minecraft:golden_axe"</li>
   <li>2. /trigger pos1</li>
   <li>3. /trigger pos2</li>
   <li>4. face the direction of pos2</li>
   <li>5. /trigger walls</li>
-  <li>Walls command works whilist facing the direction of pos2!</li>
 </ul>
 
 <h3>Structure Block States:</h3>
