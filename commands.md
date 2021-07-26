@@ -1,9 +1,11 @@
 <h3>Walls:</h3>
 <ul>
   <li>1. Hold a "minecraft:golden_axe"</li>
-  <li>2. look at the actionbar of hotbar for direction and command.</li>
-  <li>3. /trigger walls set <b>Number</b></li>
-  <li>4. Sit back and watch it work and auto remove armorstands after.</li>
+  <li>2. /trigger pos1</li>
+  <li>3. /trigger pos2</li>
+  <li>4. face the direction of pos2</li>
+  <li>5. /trigger walls</li>
+  <li>Walls command works whilist facing the direction of pos2!</li>
 </ul>
 
 <h3>Structure Block States:</h3>
@@ -19,6 +21,30 @@
   <li>/trigger rotate set 180 - Rotates Structure Block 180 Degrees.</li>
   <li>/trigger rotate set 270 - Rotates Structure Block 270 Degrees.</li>
   <li>/trigger rotate set 360 - Rotates Structure Block 360 Degrees.</li>
+</ul>
+
+<h3>outline circle:</h3>
+<p>This command is very limited to sized of the circle limit is up to 21! Examples, are below:</p>
+<ul>
+  <li>/trigger outline_circle set 3</li>
+  <li>/trigger outline_circle set 5</li>
+  <li>/trigger outline_circle set 7</li>
+  <li>/trigger outline_circle set 9</li>
+  <li>/trigger outline_circle set 11</li>
+  <li>/trigger outline_circle set 13</li>
+  <li>/trigger outline_circle set 15</li>
+  <li>/trigger outline_circle set 17</li>
+  <li>/trigger outline_circle set 19</li>
+  <li>/trigger outline_circle set 21</li>
+</ul>
+
+<h3>sphere:</h3>
+<p>This command is very limited to sized of the sphere limit is up to 9! Examples, are below:</p>
+<ul>
+  <li>/trigger sphere set 3</li>
+  <li>/trigger sphere set 5</li>
+  <li>/trigger sphere set 7</li>
+  <li>/trigger sphere set 9</li>
 </ul>
 
 <h3>Positioning:</h3>
