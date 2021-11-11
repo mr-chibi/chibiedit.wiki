@@ -1,72 +1,39 @@
-<h3>Walls:</h3>
-<p>The walls commands has been changed to direction of player facing "pos2"!</p>
+<h3>How to enable Chibi Edit:</h3>
+<p>To enable ChibiEdit make sure pack is installed and do this command: <b>/team join mcedit @s</b> <br>
+To enable the mcedit!</p>
+
+<h3>Wand:</h3>
 <ul>
-  <li>1. Hold a "minecraft:golden_axe"</li>
-  <li>2. /trigger pos1</li>
-  <li>3. /trigger pos2</li>
-  <li>4. face the direction of pos2</li>
-  <li>5. /trigger walls</li>
+  <li>To give yourself a wand do the following command: <b>/give @s minecraft:carrot_on_a_stick</b></li>
 </ul>
 
-<h3>Structure Block States:</h3>
+<h3>Positioning & Selection:</h3>
+<p>With the carrot on a stick you can do amazing things such as the following:</p>
 <ul>
-  <li>/trigger save - Changes Structure Block to Save:</li>
-  <li>/trigger load - Changes Structure Block to Load:</li>
-  <li>/trigger rotate - Changes Structure Block to rotate:</li>
+  <li>1. Right click once, to do <b>/trigger pos1</b></li>
+  <li>2. Right click twice, to do <b>/trigger pos2</b></li>
+  <li>3. Right click third, to do <b>/trigger sel</b></li>
 </ul>
 
-<h3>Rotation:</h3>
+<h3>Copy & Paste:</h3>
 <ul>
-  <li>/trigger rotate set 90 - Rotates Structure Block 90 Degrees.</li>
-  <li>/trigger rotate set 180 - Rotates Structure Block 180 Degrees.</li>
-  <li>/trigger rotate set 270 - Rotates Structure Block 270 Degrees.</li>
-  <li>/trigger rotate set 360 - Rotates Structure Block 360 Degrees.</li>
+  <li><b>/trigger copy</b> - Summons in structure blocks to save block data.</li>
+  <li><b>/trigger paste</b> - Right click, block next to redstone and click [detect]. Next, beak the redstone block and place it again to paste.</li>
 </ul>
 
-<h3>outline circle:</h3>
-<p>This command is very limited to sized of the circle limit is up to 21! Examples, are below:</p>
+<h3>Walls & Layering:</h3>
 <ul>
-  <li>/trigger outline_circle set 3</li>
-  <li>/trigger outline_circle set 5</li>
-  <li>/trigger outline_circle set 7</li>
-  <li>/trigger outline_circle set 9</li>
-  <li>/trigger outline_circle set 11</li>
-  <li>/trigger outline_circle set 13</li>
-  <li>/trigger outline_circle set 15</li>
-  <li>/trigger outline_circle set 17</li>
-  <li>/trigger outline_circle set 19</li>
-  <li>/trigger outline_circle set 21</li>
+  <li><b>/trigger walls set id</b> - After summoning Pos1 & Pos2 make sure they're facing the same direction to create walls.</li>
+  <li><b>/trigger layer set id</b> - This feat is enabled, once you create a wall, when you're not holding a <b>minecraft:carrot_on_a_stick</b>. If end up holding the <b>minecraft:carrot_on_a_stick</b> it will continue to fill the same layer.</li>
 </ul>
 
-<h3>sphere:</h3>
-<p>This command is very limited to sized of the sphere limit is up to 9! Examples, are below:</p>
+<h3>Set & Fill:</h3>
 <ul>
-  <li>/trigger sphere set 3</li>
-  <li>/trigger sphere set 5</li>
-  <li>/trigger sphere set 7</li>
-  <li>/trigger sphere set 9</li>
+  <li><b>/trigger set set id</b> - To make a set, make sure corner 1 and corner 2 are in "LINE" to enable this command.</li>
+  <li><b>/trigger fill set id</b> - To make a fill, make sure corner 1 and corner 2 are in "CORNERS" to enable this command.</li>
 </ul>
 
-<h3>Positioning:</h3>
+<h3>Pillar:</h3>
 <ul>
-  <li>/trigger pos1 - Places Structure Block in Position 1.</li>
-  <li>/trigger pos2 - Places Structure Block in Position 2.</li>
-</ul>
-
-<h3>Copying:</h3>
-<ul>
-  <li>To copy a structure:</li>
-  <li>1. "Right Click" the "Save" Block</li>
-  <li>2. Click "Detect"</li>
-  <li>3. Then, place a "redstone_block" on empty side.</li>
-</ul>
-
-<h3>Pasting:</h3>
-<ul>  
-  <li>/trigger paste - Copys the positions of 1 & 2 and places it.</li>
-</ul>
-
-<h3>Clearing Selection & Positioning:</h3>
-<ul>
-  <li>/trigger sel - Clears all armorstands & structure blocks.</li>
+  <li><b>/trigger pillar set id</b> - To make a pillar, make sure corner 1 and corner 2 are in "BELOW" or "ABOVE" each other.</li>
 </ul>
