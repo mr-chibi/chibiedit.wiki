@@ -1,7 +1,7 @@
-#
+
 1 - air
 
-#
+
 2 - stone
 3 - granite
 4 - polished_granite
@@ -16,7 +16,7 @@
 13 - tuff
 14 - dripstone_block
 
-#
+
 15 - grass_block
 16 - dirt
 17 - coarse_dirt
@@ -25,10 +25,10 @@
 20 - crimson_nylium
 21 - warped_nylium
 
-#
+
 22 - cobblestone
 
-#
+
 23 - oak_planks
 24 - spruce_planks
 25 - birch_planks
@@ -38,15 +38,15 @@
 29 - crimson_planks
 30 - warped_planks
 
-#
+
 31 - bedrock
 
-#
+
 31 - sand
 32 - red_sand
 33 - gravel
 
-#
+
 34 - coal_ore
 35 - deepslate_coal_ore
 36 - iron_ore
@@ -67,7 +67,7 @@
 51 - nether_quartz_ore
 52 - ancient_debris
 
-#
+
 53 - coal_block
 54 - raw_iron_block
 55 - raw_copper_block
@@ -87,7 +87,7 @@
 69 - weathered_cut_copper
 70 - oxidized_cut_copper
 
-#
+
 71 - oak_log
 72 - spruce_log
 73 - birch_log
@@ -97,7 +97,7 @@
 77 - crimson_stem
 78 - warped_stem
 
-#
+
 79 - stripped_oak_log
 80 - stripped_spruce_log
 81 - stripped_birch_log
@@ -107,7 +107,7 @@
 85 - stripped_crimson_stem
 86 - stripped_warped_stem
 
-#
+
 87 - stripped_oak_wood
 88 - stripped_spruce_wood
 89 - stripped_birch_wood
@@ -117,7 +117,7 @@
 93 - stripped_crimson_hyphae
 94 - stripped_warped_hyphae
 
-#
+
 95 - oak_wood
 96 - spruce_wood
 97 - birch_wood
@@ -127,7 +127,7 @@
 101 - crimson_hyphae
 102 - warped_hyphae
 
-#
+
 103 - oak_leaves
 104 - spruce_leaves
 105 - birch_leaves
@@ -137,21 +137,21 @@
 109 - azalea_leaves
 110 - flowering_azalea_leaves
 
-#
+
 111 - sponge
 112 - wet_sponge
 
-#
+
 113 - glass
 114 - tinted_glass
 115 - lapis_block
 
-#
+
 116 - sandstone
 117 - chiseled_sandstone
 118 - cut_sandstone
 
-#
+
 119 - white_wool
 120 - orange_wool
 121 - magenta_wool
@@ -169,7 +169,7 @@
 133 - red_wool
 134 - black_wool
 
-#
+
 135 - oak_slab
 136 - spruce_slab
 137 - birch_slab
@@ -195,17 +195,17 @@
 157 - prismarine_brick_slab
 159 - dark_prismarine_slab
 
-#
+
 160 - smooth_quartz
 161 - smooth_red_sandstone
 162 - smooth_sandstone
 163 - smooth_stone
 
-#
+
 164 - bricks
 165 - bookshelf
 
-#
+
 166 - mossy_cobblestone
 167 - obsidian
 168 - purpur_block
@@ -216,7 +216,7 @@
 173 - ice
 174 - snow_block
 
-#
+
 175 - clay
 176 - pumpkin
 177 - carved_pumpkin
@@ -227,7 +227,7 @@
 182 - basalt
 183 - polished_basalt
 
-#
+
 184 - smooth_basalt
 185 - glowstone
 186 - stone_bricks
@@ -238,7 +238,7 @@
 200 - cracked_deepslate_bricks
 201 - deepslate_tiles
 
-#
+
 202 - cracked_deepslate_tiles
 203 - chiseled_deepslate
 204 - melon
@@ -249,7 +249,7 @@
 209 - cracked_nether_bricks
 210 - chiseled_nether_bricks
 
-#
+
 211 - nether_brick_stairs
 212 - end_stone
 213 - end_stone_bricks
@@ -260,7 +260,7 @@
 218 - jungle_stairs
 219 - crimson_stairs
 
-#
+
 220 - warped_stairs
 221 - chiseled_quartz_block
 222 - quartz_block
@@ -271,7 +271,7 @@
 227 - orange_terracotta
 228 - magenta_terracotta
 
-#
+
 229 - light_blue_terracotta
 230 - yellow_terracotta
 231 - lime_terracotta
@@ -282,7 +282,7 @@
 236 - purple_terracotta
 237 - blue_terracotta
 
-#
+
 238 - brown_terracotta
 239 - green_terracotta
 240 - red_terracotta
@@ -293,7 +293,7 @@
 245 - acacia_stairs
 246 - dark_oak_stairs
 
-#
+
 247 - white_stained_glass
 248 - orange_stained_glass
 249 - magenta_stained_glass
@@ -304,7 +304,7 @@
 254 - gray_stained_glass
 255 - light_gray_stained_glass
 
-#
+
 256 - cyan_stained_glass
 257 - purple_stained_glass
 258 - blue_stained_glass
@@ -315,7 +315,7 @@
 263 - prismarine
 264 - prismarine_bricks
 
-#
+
 265 - dark_prismarine
 266 - prismarine_stairs
 267 - prismarine_brick_stairs
@@ -326,7 +326,7 @@
 272 - cut_red_sandstone
 273 - red_sandstone_stairs
 
-#
+
 274 - magma_block
 275 - nether_wart_block
 276 - warped_wart_block
@@ -337,7 +337,7 @@
 281 - magenta_concrete
 282 - light_blue_concrete
 
-#
+
 283 - yellow_concrete
 284 - lime_concrete
 285 - pink_concrete
@@ -348,7 +348,7 @@
 290 - blue_concrete
 291 - brown_concrete
 
-#
+
 292 - green_concrete
 293 - red_concrete
 294 - black_concrete
@@ -359,7 +359,7 @@
 298 - yellow_concrete_powder
 299 - lime_concrete_powder
 
-#
+
 300 - pink_concrete_powder
 301 - gray_concrete_powder
 302 - light_gray_concrete_powder
@@ -370,7 +370,7 @@
 307 - green_concrete_powder
 308 - red_concrete_powder
 
-#
+
 309 - black_concrete_powder
 310 - dead_tube_coral_block
 311 - dead_brain_coral_block
@@ -381,7 +381,7 @@
 316 - brain_coral_block
 317 - bubble_coral_block
 
-#
+
 318 - fire_coral_block
 319 - horn_coral_block
 320 - blue_ice
@@ -392,7 +392,7 @@
 325 - mossy_cobblestone_stairs
 326 - end_stone_brick_stairs
 
-#
+
 327 - stone_stairs
 328 - smooth_sandstone_stairs
 329 - smooth_quartz_stairs
@@ -403,7 +403,7 @@
 334 - diorite_stairs
 335 - cobbled_deepslate_stairs
 
-#
+
 336 - polished_deepslate_stairs
 337 - deepslate_brick_stairs
 338 - deepslate_tile_stairs
@@ -414,7 +414,7 @@
 343 - mossy_cobblestone_slab
 344 - end_stone_brick_slab
 
-#
+
 345 - smooth_sandstone_slab
 346 - smooth_quartz_slab
 347 - granite_slab
@@ -425,7 +425,7 @@
 352 - cobbled_deepslate_slab
 353 - polished_deepslate_slab
 
-#
+
 354 - deepslate_brick_slab
 355 - deepslate_tile_slab
 356 - dried_kelp_block
@@ -436,7 +436,7 @@
 361 - gilded_blackstone
 362 - polished_blackstone
 
-#
+
 363 - polished_blackstone_slab
 364 - polished_blackstone_stairs
 365 - chiseled_polished_blackstone
